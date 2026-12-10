@@ -1,0 +1,14 @@
+{
+  "name": "pumpkin-flight-lab",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && python3 server.py",
+    "test": "node --test web/*.test.js"
+  },
+  "dependencies": {
+    "three": "^0.183.0"
+  }
+}

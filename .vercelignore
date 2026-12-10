@@ -1,0 +1,10 @@
+analysis
+node_modules
+dist
+.git
+artifacts
+server.py
+web/*.test.js
+requirements.txt
+__pycache__
+.DS_Store

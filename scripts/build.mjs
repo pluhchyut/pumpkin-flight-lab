@@ -1,0 +1,13 @@
+import { mkdir, copyFile, rm } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const dist=new URL('../dist/',import.meta.url);
+await rm(dist,{recursive:true,force:true});
+for(const dir of ['web/','vendor/three/addons/controls/','vendor/three/addons/renderers/'])await mkdir(new URL(dir,dist),{recursive:true});
+for(const name of ['index.html','frame.html','style.css','app.js','frame-geometry.js','timber-inspector.js','timber-inspector.css','physics.js','sim-worker.js','sim.css','sim.js','sim-scene.js'])await copyFile(`${root}web/${name}`,new URL(`web/${name}`,dist));
+await copyFile(`${root}web/index.html`,new URL('index.html',dist));
+for(const name of ['three.module.js','three.core.js'])await copyFile(`${root}node_modules/three/build/${name}`,new URL(`vendor/three/${name}`,dist));
+await copyFile(`${root}node_modules/three/examples/jsm/controls/OrbitControls.js`,new URL('vendor/three/addons/controls/OrbitControls.js',dist));
+await copyFile(`${root}node_modules/three/examples/jsm/renderers/CSS2DRenderer.js`,new URL('vendor/three/addons/renderers/CSS2DRenderer.js',dist));
+await copyFile(`${root}node_modules/three/LICENSE`,new URL('vendor/three/LICENSE',dist));
+console.log('Built simulator and frame viewer → dist/');

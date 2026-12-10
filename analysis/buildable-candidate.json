@@ -1,0 +1,78 @@
+{
+  "design": {
+    "long_ft": 10.0,
+    "short_ft": 3.25,
+    "hanger_ft": 4.166666666666667,
+    "sling_ft": 9.25,
+    "pivot_ft": 9.0,
+    "pumpkin_lb": 12.0,
+    "pumpkin_diameter_in": 10.0,
+    "plate_lb": 540.0,
+    "hanger_lb": 15.0,
+    "arm_width_in": 4.5,
+    "arm_depth_in": 9.25,
+    "timber_density": 500.0,
+    "plate_diameter_in": 17.5,
+    "trough_ft": 0.25,
+    "arm_damping": 0.0,
+    "hinge_damping": 0.0,
+    "cd": 0.6
+  },
+  "nominal": {
+    "model_version": 2,
+    "forward_x": -1.0,
+    "design": {
+      "long_ft": 10.0,
+      "short_ft": 3.25,
+      "hanger_ft": 4.166666666666667,
+      "sling_ft": 9.25,
+      "pivot_ft": 9.0,
+      "pumpkin_lb": 12,
+      "pumpkin_diameter_in": 10,
+      "plate_lb": 540.0,
+      "hanger_lb": 15.0,
+      "arm_width_in": 4.5,
+      "arm_depth_in": 9.25,
+      "timber_density": 500.0,
+      "plate_diameter_in": 17.5,
+      "trough_ft": 0.25,
+      "arm_damping": 0.0,
+      "hinge_damping": 0.0,
+      "cd": 0.6
+    },
+    "range_ft": 248.4664756902647,
+    "landing_x_ft": -248.4664756902647,
+    "release_velocity": [
+      -23.22913717412757,
+      18.018001039321376
+    ],
+    "release_position": [
+      2.4029117414617605,
+      7.840112750036182
+    ],
+    "release_time": 1.191230483039941,
+    "release_angle_deg": 37.79943832616791,
+    "release_speed_mps": 29.397979102438683,
+    "release_height_ft": 25.722154691719755,
+    "release_relative_angle_deg": 327.61037472783016,
+    "arm_mass_lb": 119.55198309552694,
+    "lift_time": 0.5512304830399404,
+    "energy_relative_drift": 2.4302151029278252e-09,
+    "peak_pivot_lbf": 1890.5491752964126,
+    "peak_hanger_lbf": 1945.0589664479182,
+    "peak_sling_resultant_lbf": 253.61666813284566,
+    "peak_arm_bending_lbft": 2639.2894333470654,
+    "nominal_arm_bending_psi": 493.5413403603707,
+    "post_release_ground_collision": false,
+    "min_plate_ground_clearance_in": 10.667620491612718,
+    "cw_drop_at_release_ft": 5.245108728236901,
+    "flight_s": 3.913545979886336
+  },
+  "worst": {
+    "peak_pivot_lbf": 2372.4269722062927,
+    "peak_hanger_lbf": 2519.6170498168385,
+    "peak_sling_resultant_lbf": 281.13289269568025,
+    "peak_arm_bending_lbft": 2795.617455909358,
+    "nominal_arm_bending_psi": 522.7743380060421
+  }
+}
